@@ -5,7 +5,7 @@
     error_logger:error_msg("error_logger~n"),
     test_server:format("test_server~n"),
 
-Output for all of them is redirected to the logfile and only shown to the user if the test fails.
+Output for ct, error_logger, and test_server is redirected to the logfile and only shown to the user if the test fails. I think. Output for io:format, I have no idea. Sometimes it shows up sometimes not. WTF?
 
 ##How do the various logging calls behave in common test suites?##
 
