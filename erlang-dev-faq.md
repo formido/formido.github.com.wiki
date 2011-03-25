@@ -13,6 +13,6 @@ Untested, but I believe io:format goes to the logfile, error_logger shows to use
 
 ##How do you prevent data structures from being truncated in io:format calls?##
 
-    rp() 
+    rp(term()) 
 
 [[http://stackoverflow.com/questions/5415221/erlang-show-all-registered-process]]
