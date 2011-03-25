@@ -10,3 +10,9 @@ Output for ct, error_logger, and test_server is redirected to the logfile and on
 ##How do the various logging calls behave in common test suites?##
 
 Untested, but I believe io:format goes to the logfile, error_logger shows to user, and test_server:format depends on your current urgency setting as mentioned in the docs for that call. Not sure at all how this differs based on if the calls is in the suite module itself or part of the system under test.
+
+##How do you prevent data structures from being truncated in io:format calls?##
+
+    rp() 
+
+[[http://stackoverflow.com/questions/5415221/erlang-show-all-registered-process]]
