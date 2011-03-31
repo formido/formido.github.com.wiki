@@ -20,3 +20,7 @@ Untested, but I believe io:format goes to the logfile, error_logger shows to use
 ##How do you use rebar to releases and hot code upgrades?##
 
 [[http://www.metabrew.com/article/erlang-rebar-tutorial-generating-releases-upgrades]]
+
+##How can you parse query strings with multibyte utf8 characters?##
+
+https://github.com/mochi/mochiweb/issues/33
