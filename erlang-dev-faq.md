@@ -16,3 +16,7 @@ Untested, but I believe io:format goes to the logfile, error_logger shows to use
     rp(term()) 
 
 [[http://stackoverflow.com/questions/5415221/erlang-show-all-registered-process]]
+
+##How do you use rebar to releases and hot code upgrades?##
+
+[[http://www.metabrew.com/article/erlang-rebar-tutorial-generating-releases-upgrades]]
