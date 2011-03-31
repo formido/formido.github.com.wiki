@@ -23,4 +23,8 @@ Untested, but I believe io:format goes to the logfile, error_logger shows to use
 
 ##How can you parse query strings with multibyte utf8 characters?##
 
-https://github.com/mochi/mochiweb/issues/33
+[[https://github.com/mochi/mochiweb/issues/33]]
+
+##How can I manage log output across a distributed cluster?##
+
+[[http://www.stackoverflow.com/questions/4939263/controlling-log-output]]
