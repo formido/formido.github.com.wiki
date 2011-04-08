@@ -28,3 +28,7 @@ Untested, but I believe io:format goes to the logfile, error_logger shows to use
 ##How can I manage log output across a distributed cluster?##
 
 [[http://www.stackoverflow.com/questions/4939263/controlling-log-output]]
+
+##How can I fold data with a list comprehension?##
+
+[[http://erlanganswers.com/web/mcedemo/VersionedVariables.html#folding]]
