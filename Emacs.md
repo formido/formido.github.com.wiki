@@ -5,3 +5,9 @@ Feeds region to command and replaces region with result. For example, selection 
 ##### Enable using non-SSL ajax from skewer-mode on SSL pages in Chrome #####
 
     open -a Google\ Chrome --args --disable-web-security --allow-running-insecure-content
+
+##### Rewrap comments #####
+
+0. Case-by-case: <kbd>M-q</kbd> for `fill-paragraph`.
+
+0. [Automatically everywhere: ](http://stackoverflow.com/questions/2214199/how-to-use-emacs-to-write-comments-with-proper-indentation-line-length-and-wra)
