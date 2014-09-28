@@ -4,7 +4,7 @@ Feeds region to command and replaces region with result. For example, selection 
 
 ##### Enable using non-SSL ajax from skewer-mode on SSL pages in Chrome #####
 
-    open -a Google\ Chrome --args --disable-web-security --allow-running-insecure-content
+    open -a Google\ Chrome --args --disable-web-security --allow-running-insecure-content --allow-file-access-from-files
 
 ##### Rewrap comments #####
 
