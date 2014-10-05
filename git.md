@@ -1,3 +1,7 @@
+##### Revert a single file #####
+
+    git checkout [filename]
+
 ##### Stage part of a file #####
 
     git add --patch
