@@ -2,7 +2,7 @@
 
 <kbd>C-c ></kbd> - Shift the region 4 spaces to the right
 
-<kbd>C-c </kbd> - Shift the region 4 spaces to the left
+<kbd>C-c <</kbd> - Shift the region 4 spaces to the left
 
 ##### Shell command on region ######
 
