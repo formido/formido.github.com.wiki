@@ -1,3 +1,9 @@
+##### Indent region in python-mode #####
+
+<kbd>C-c ></kbd> - Shift the region 4 spaces to the right
+
+<kbd>C-c </kbd> - Shift the region 4 spaces to the left
+
 ##### Shell command on region ######
 
 Feeds region to command and replaces region with result. For example, selection some compacted JSON, then hit <kbd>C-u M-|</kbd> and it will be replaced by pretty-printed JSON.
