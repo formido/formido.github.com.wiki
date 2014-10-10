@@ -1,3 +1,14 @@
+##### Fix anything #####
+
+    git reflog
+
+...sample output:
+
+    95ffd76 HEAD@{1}: merge refactor-monitor-reports-wip: Fast-forward
+    bf0e1cd HEAD@{2}: checkout: moving from refactor-monitor-reports-wip to dev
+
+    git reset --hard HEAD@{2}
+
 ##### Revert a single file #####
 
     git checkout [filename]
