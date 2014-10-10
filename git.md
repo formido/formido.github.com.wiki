@@ -1,3 +1,7 @@
+##### Squash a feature branch #####
+
+http://makandracards.com/makandra/527-squash-several-git-commits-into-a-single-commit
+
 ##### Fix anything #####
 
     git reflog
