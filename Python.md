@@ -1,3 +1,12 @@
+#### Merge two dicts #####
+
+```python
+>>> x = {'a':1}
+>>> y = {'a':2}
+>>> dict(x, **y)
+>>> {'a': 2}
+```
+
 ##### Split list into chunks #####
 
 ```python
