@@ -1,17 +1,17 @@
 ##### Squash a feature branch #####
-```bash
-# Switch to the master branch and make sure you are up to date.
+Switch to the master branch and make sure you are up to date.
+```
 git checkout master
 git fetch 
 git pull
 git merge [feature branch]
-
-# Reset the master branch to origin's state.
+```
+Reset the master branch to origin's state.
+```
 git reset origin/[remote mainline branch]
-
-# Git now considers all changes as unstaged changes.
-# We can add these changes as one commit.
-# Adding . will also add untracked files.
+```
+Git now considers all changes as unstaged changes. We can add these changes as one commit. Adding . will also add untracked files.
+```
 git add --all
 git commit
 ```
