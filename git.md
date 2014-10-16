@@ -1,7 +1,7 @@
 ##### Squash a feature branch #####
 Switch to the master branch and make sure you are up to date.
 ```
-git checkout master
+git checkout [mainline branch]
 git fetch 
 git pull
 git merge [feature branch]
