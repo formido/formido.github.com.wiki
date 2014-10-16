@@ -10,7 +10,7 @@ Reset the master branch to origin's state.
 ```
 git reset origin/[remote mainline branch]
 ```
-Git now considers all changes as unstaged changes. We can add these changes as one commit. Adding . will also add untracked files.
+Git now considers all changes as unstaged changes. We can add these changes as one commit. Adding `.` will also add untracked files.
 ```
 git add --all
 git commit
