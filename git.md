@@ -1,5 +1,5 @@
 ##### Squash a feature branch #####
-```shell
+```bash
 # Switch to the master branch and make sure you are up to date.
 git checkout master
 git fetch 
