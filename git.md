@@ -1,4 +1,5 @@
 ##### Squash a feature branch #####
+```shell
 # Switch to the master branch and make sure you are up to date.
 git checkout master
 git fetch 
@@ -13,6 +14,7 @@ git reset origin/[remote mainline branch]
 # Adding . will also add untracked files.
 git add --all
 git commit
+```
 
 ##### Fix anything #####
 
