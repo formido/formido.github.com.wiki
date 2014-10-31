@@ -1,6 +1,7 @@
 ##### Send PostgreSQL query #####
 
 <kbd>C-c C-c</kbd> sends block.
+
 <kbd>C-c C-b</kbd> sends buffer.
 
 ##### Connect PostgreSQL to inferior process #####
