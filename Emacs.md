@@ -1,3 +1,20 @@
+##### Send PostgreSQL query #####
+
+<kbd>C-c C-c</kbd> sends block.
+<kbd>C-c C-b</kbd> sends buffer.
+
+##### Connect PostgreSQL to inferior process #####
+
+`M-x sql-set-sqli-buffer`
+
+##### Get PostgreSQL syntax highlighting #####
+
+`M-x sql-set-product`
+
+##### Create a PostgreSQL inferior process #####
+
+`M-x sql-postgres`
+
 ##### Indent region in python-mode #####
 
 <kbd>C-c ></kbd> - Shift the region 4 spaces to the right
