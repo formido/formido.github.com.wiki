@@ -6,4 +6,5 @@
 
 ###### Phone UI
 
-https://www.pinterest.com/warmarc/flat-ui-design/
+* https://www.pinterest.com/warmarc/flat-ui-design/
+* http://pttrns.com/
