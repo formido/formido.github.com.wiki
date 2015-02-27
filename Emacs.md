@@ -37,3 +37,11 @@ Feeds region to command and replaces region with result. For example, selection 
 0. Case-by-case: <kbd>M-q</kbd> for `fill-paragraph`.
 
 0. [Automatically everywhere: ](http://stackoverflow.com/questions/2214199/how-to-use-emacs-to-write-comments-with-proper-indentation-line-length-and-wra)
+
+##### Iterate private SQL gist
+
+0. <kbd>M-x sql-postgres</kbd> to open a new database session.
+0. Open a `.sql` buffer.
+0. <kbd>M-x sql-set-product</kbd> and type `postgres`.
+0. <kbd>M-x sql-set-sqli-buffer</kbd> and choose the buffer name, possibly the default `*SQL*`.
+0. Send commands with <kbd>sql-send-region</kbd> or <kbd>C-c C-r</kbd>.
