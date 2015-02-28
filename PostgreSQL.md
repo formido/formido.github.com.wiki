@@ -22,3 +22,5 @@ WITH items AS (
   FROM items
   ORDER BY 1,2,3,4
 ```
+
+[I also like the sample here.](http://stackoverflow.com/a/3160565/274561)
