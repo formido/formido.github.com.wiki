@@ -9,3 +9,5 @@
 * DRY is something you can also prematurely and overly optimize. Often perfectly DRY code is a maze of complex and nested logic, or abstractions strewn across many files, making it unnecessarily harder to grok the essence. Are you sure you need that abstraction? Yes, you might have to change a color code multiple places sometimes...that's OK. There's a lot of different dimensions needing optimization, don't fetishize the wrong ones.
 * Get a draft of the final product done as soon as possible: It motivates and clarifies.
 * Do test driven development if possible, but be efficient. When prototyping use a handful of high level functional tests. Only move to full coverage if it makes sense given resources and purpose. You don't need full coverage for low ROI projects, short term projects, or testing-the-waters projects. Figure out ways to bake in reliability without full unit testing, like simplicity of code and features and using run time assertions.
+* Write the developer docs as you go.
+* Write the user docs as you go.
