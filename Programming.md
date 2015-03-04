@@ -1,5 +1,6 @@
 ##### Principles
 
+* Ignore principles and write code. Perfection is the enemy of the good is not just a trite homily.
 * Always economize the feedback loop at the beginning of writing a new feature.
 * When creating a tabular interface, start with the view. Find the best data representation that can be immediately transformed by the API of the presentation layer. Next craft a query that gets data from the storage back-end that comes as close as possible to matching what the presentation layer wants. Leave as little necessary to the controller as possible.
 * Design the UI to self-verify the correctness of data processing code, or at least provide hints that a bug may be lurking.
