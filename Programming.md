@@ -12,4 +12,4 @@
 * Do test driven development if possible, but be efficient. When prototyping use a handful of high level functional tests. Only move to full coverage if it makes sense given resources and purpose. You don't need full coverage for low ROI projects, short term projects, or testing-the-waters projects. Figure out ways to bake in reliability without full unit testing, like simplicity of code and features and using run time assertions.
 * Write the developer docs as you go, this lets you collect reference links for example.
 * Write the user docs as you go.
-* If a change a bunch of UI or structures in parallel, do it to one part and get good feedback before implementing the remainder. One way to do this is to roll out the feature piecemeal.
+* If change a bunch of UI or structures in parallel, do it to one part and get good feedback before implementing the remainder. One way to do this is to roll out the feature piecemeal.
