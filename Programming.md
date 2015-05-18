@@ -14,6 +14,6 @@
 * Write the user docs as you go.
 * If changing a bunch of UI or structures in parallel, do it to one part and get good feedback before implementing the remainder. One way to do this is to roll out the feature piecemeal.
 * Sometimes, when you think you want to rewrite a system because you don't understand it anymore, just creating good dev docs can help.
-* Sometimes, when you think you want to rewrite a system because you don't understand it anymore, starting a new system side-by-side can be illuminating and therapeutic. In some cases, you can write a new API within the older system, borrowing parts that are still useful, and eventually migrate clients to the new API and whittling off the old version.
+* Sometimes, when you think you want to rewrite a system because you don't understand it anymore, starting a new system side-by-side can be illuminating and therapeutic. In some cases, you can write a new API within the older system, borrowing parts that are still useful, and eventually migrate clients to the new API and whittle off the old version.
 * When approaching a new problem, be very comfortable exploring the domain from many angles with tons of throw-away code.
 * Re-read these principles before starting a tricky problem or if you get stuck.
