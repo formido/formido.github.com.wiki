@@ -1,3 +1,8 @@
+# Stop a `heart`-restarted node
+
+1. Start a second node and connect to the first node: https://www.ejabberd.im/interconnect-erl-nodes
+2. Kill the first node: `init:stop().`
+
 ##### How do the various logging calls behave in common test suites while run by rebar? #####
 
     io:format("io~n"),
