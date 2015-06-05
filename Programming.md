@@ -17,3 +17,4 @@
 * Sometimes, when you think you want to rewrite a system because you don't understand it anymore, starting a new system side-by-side can be illuminating and therapeutic. In some cases, you can write a new API within the older system, borrowing parts that are still useful, and eventually migrate clients to the new API and whittle off the old version.
 * When approaching a new problem, be very comfortable exploring the domain from many angles with tons of throw-away code.
 * Re-read these principles before starting a tricky problem or if you get stuck.
+* Don't worry too much about all the features you're missing. Be happy that the one thing you're doing is done well and can stand on its own. Be happy that the next feature will fit well with the last.
