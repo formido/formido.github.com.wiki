@@ -1,0 +1,1 @@
+The state at a URL should be a single javascript/json/data object.
