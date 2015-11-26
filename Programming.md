@@ -19,3 +19,4 @@
 * Re-read these principles before starting a tricky problem or if you get stuck.
 * Don't worry too much about all the features you're missing. Be happy that the one thing you're doing is done well and can stand on its own. Be happy that the next feature will fit well with the last.
 * When doing major design refactors, do an aspirational prototype ala Calypso at WordPress: https://developer.wordpress.com/2015/11/23/the-story-behind-the-new-wordpress-com/
+* It's ok to do lots of studies around a feature or project. Don't try to fit everything in your head before the trial and error phase.
